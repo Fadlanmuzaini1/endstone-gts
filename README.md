@@ -1,3 +1,8 @@
+#### (Choose your language below / Pilih bahasa dibawah)
+[![English](https://img.shields.io/badge/Language-English-blue)](README.md)
+[![Bahasa Indonesia](https://img.shields.io/badge/Language-Indonesia-green)](README-id.md)
+---
+
 # endstone-gts — Global Trading Station (Item Market) for Endstone
 
 GUI item marketplace for Minecraft Bedrock on [Endstone](https://github.com/EndstoneMC/endstone) 0.11.x.
